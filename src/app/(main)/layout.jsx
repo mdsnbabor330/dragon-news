@@ -1,7 +1,8 @@
 import React from "react";
 import Header from "@/components/shared/Header";
-import Navbar from "@/components/shared/Navbar";
+
 import BreakingNews from "@/components/shared/BreakingNews";
+import Navbar from "@/components/shared/Navbar";
 const Mainlayout = ({ children }) => {
   return (
     <>

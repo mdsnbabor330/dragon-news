@@ -4,7 +4,7 @@ import Marquee from 'react-fast-marquee';
 const news=[
     {
         id:1,
-        title:'Breacking News: Major Event Unfolds in the City',
+        title:'Breaking News: Major Event Unfolds in the City',
     },
     {
         id:2,

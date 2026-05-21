@@ -11,13 +11,13 @@ const NewsDetailsCard = ({ newsItem }) => {
         <div className="flex items-center gap-2">
           <Image
             src={newsItem.author.img}
-            alt={newsItem.author.name}
+            alt={newsItem.author.name || "Author"}
             width={30}
             height={30}
             className="object-cover rounded-full"
           />
           <div>
-            <h3 className="text-md font-medium">{newsItem.author.name}</h3>
+            <h3 className="text-md font-medium">{newsItem.author.name || "Unknown Author"}</h3>
             <p className="text-xs">{newsItem.author.published_date}</p>
           </div>
         </div>
@@ -34,7 +34,7 @@ const NewsDetailsCard = ({ newsItem }) => {
         <figure>
           <Image
             src={newsItem.image_url}
-            alt={newsItem.title}
+            alt={newsItem.title || "News Image"}
             width={800}
             height={300}
             className="object-cover rounded-sm"

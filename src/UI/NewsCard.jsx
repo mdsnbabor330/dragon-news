@@ -10,12 +10,12 @@ const NewsCard = ({ newsItem }) => {
       <div className="bg-[#F3F3F3] p-3 flex items-center justify-between ">
         <div className="flex items-center gap-2">
           <Image
-          src={newsItem.author.img}
-          alt={newsItem.author.name}
-          width={30}
-          height={30}
-          className="object-cover rounded-full"
-        />
+            src={newsItem.author.img}
+            alt={newsItem.author.name || "Author"}
+            width={30}
+            height={30}
+            className="object-cover rounded-full"
+          />
         <div>
           <h3 className="text-md font-medium">{newsItem.author.name}</h3>
           <p className="text-xs">{newsItem.author.published_date}</p>
@@ -31,19 +31,19 @@ const NewsCard = ({ newsItem }) => {
         </div>
       </div>
         <div className="card-body p-4">
-          <h2 className="card-title">{newsItem.title}</h2>
+          <h2 className="card-title">{newsItem.title || "Untitled News"}</h2>
           <figure>
             <Image
-              src={newsItem.image_url}
-              alt={newsItem.title}
-              width={600}
+              src={newsItem.image_url || "/default-news.jpg"}
+              alt={newsItem.title || "News Image"}
+              width={800}
               height={300}
               className="object-cover rounded-sm"
             />
           </figure>
           
           <p className="line-clamp-3">
-            {newsItem.details}
+            {newsItem.details || "No details available."}
           </p>
           <div className="pb-4 border-b border-gray-200">
             <Link href={`/news/${newsItem._id}`} className="text-orange-500 font-medium">
